@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+_profdir/
+_prof*.mjs
+_v8probe*.mjs
+_smoke.mjs
+bench/latest.json
+*.cpuprofile
+
+# 预告片渲染工程（本地构建用，不入库）
+_video/

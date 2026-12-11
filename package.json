@@ -1,0 +1,40 @@
+{
+  "name": "katana-regex",
+  "version": "0.1.0",
+  "description": "katana —— 线性时间正则引擎。不回溯，不爆炸，不妥协。",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "katana": "./bin/katana.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "fuzz": "node test/fuzz.mjs",
+    "bench": "node bench/redos-arena.mjs",
+    "scaling": "node bench/scaling.mjs"
+  },
+  "keywords": [
+    "regex",
+    "regexp",
+    "redos",
+    "nfa",
+    "pike-vm",
+    "linear-time",
+    "no-backtracking",
+    "security"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "doujiaozh (https://github.com/doujiaozh)",
+  "license": "MIT"
+}
